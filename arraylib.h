@@ -39,9 +39,18 @@ void displayArray(int arr[], int size){
     return;
 }
 void reverseArray(int arr[], int size){
+    int i = 0;
+    int j = size-1;
+    while(i<=j){
+        int temp = arr[i];
+        arr[i] = arr[j];
+        arr[j] = temp;
+        i++;
+        j--;
+    }
     printf("Reverse array is displayed as: ");
-    for(int i=size-1; i>=0; i--){
-        printf("%d, ", arr[i]);
+    for(int k=0; k<size; k++){
+        printf("%d ", arr[k]);
     }
     return;
 }

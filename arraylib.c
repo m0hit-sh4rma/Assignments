@@ -12,8 +12,6 @@ int main(void){
     reverseArray(a,n);
     printf("\n");
     displayArray(a,n);
-    printf("\n");
-    printf("Value %d is at %d index.", value, linearSearch(a,n,value));
-
+    
     return 0;
 }
